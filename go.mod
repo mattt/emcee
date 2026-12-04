@@ -2,6 +2,8 @@ module github.com/mattt/emcee
 
 go 1.24.0
 
+toolchain go1.27.4
+
 require (
 	github.com/google/jsonschema-go v0.2.0
 	github.com/hashicorp/go-retryablehttp v0.7.7
